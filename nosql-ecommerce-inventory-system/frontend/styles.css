@@ -1,0 +1,114 @@
+/* ----- GENERAL ----- */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: #eef1f5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+/* ----- GRID ----- */
+.grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ----- CARD ----- */
+.card {
+    background: white;
+    padding: 25px;
+    width: 450px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* ----- HEADINGS ----- */
+.title {
+    margin-top: 0;
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* ----- FORM ----- */
+.form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.form input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px #007bff40;
+}
+
+/* ----- BUTTONS ----- */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.btn.green {
+    background: #28a745;
+}
+
+.btn.green:hover {
+    background: #1e7e34;
+}
+
+/* ----- LIST ----- */
+.list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.list li {
+    background: #fafafa;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-left: 5px solid #007bff;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.list li:hover {
+    background: #f1f1f1;
+}
+

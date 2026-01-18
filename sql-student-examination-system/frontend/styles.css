@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    color: #fff;
+    text-shadow: 1px 1px 3px #00000050;
+}
+
+.section {
+    background: rgba(255,255,255,0.9);
+    padding: 15px 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.section input, .section select {
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.section button {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ff6b6b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.section button:hover {
+    background-color: #ff4757;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    width: 200px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}

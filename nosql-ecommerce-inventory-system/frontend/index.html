@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Inventory</title>
+    <link rel="stylesheet" href="static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">E-Commerce Inventory & Orders</h1>
+
+        <div class="grid">
+            <!-- PRODUCTS SECTION -->
+            <div class="card">
+                <h2 class="title">Products</h2>
+                
+                <form id="productForm" class="form">
+                    <input type="text" id="name" placeholder="Product Name" required>
+                    <input type="number" id="price" placeholder="Price" required>
+                    <input type="number" id="stock" placeholder="Stock" required>
+                    <input type="text" id="description" placeholder="Description" required>
+                    <button type="submit" class="btn">+ Add Product</button>
+                </form>
+
+                <ul id="productList" class="list"></ul>
+            </div>
+
+            <!-- ORDERS SECTION -->
+            <div class="card">
+                <h2 class="title">Orders</h2>
+
+                <form id="orderForm" class="form">
+                    <input type="text" id="customerName" placeholder="Customer Name" required>
+                    <input type="text" id="productId" placeholder="Product ID" required>
+                    <input type="number" id="quantity" placeholder="Quantity" required>
+                    <button type="submit" class="btn green">Place Order</button>
+                </form>
+
+                <ul id="orderList" class="list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>

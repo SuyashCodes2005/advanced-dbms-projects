@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Examination System</title>
+    <!-- Direct path to CSS -->
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Examination System</h1>
+
+        <!-- Add Student -->
+        <div class="section">
+            <h2>Add Student</h2>
+            <input type="text" id="student_name" placeholder="Name">
+            <input type="email" id="student_email" placeholder="Email">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <!-- Add Exam -->
+        <div class="section">
+            <h2>Add Exam</h2>
+            <input type="text" id="exam_subject" placeholder="Subject">
+            <input type="number" id="exam_total" placeholder="Total Marks">
+            <button onclick="addExam()">Add Exam</button>
+        </div>
+
+        <!-- Add Result -->
+        <div class="section">
+            <h2>Add Result</h2>
+            <select id="result_student"></select>
+            <select id="result_exam"></select>
+            <input type="number" id="marks_obtained" placeholder="Marks Obtained">
+            <button onclick="addResult()">Add Result</button>
+        </div>
+
+        <!-- View Results -->
+        <div class="section">
+            <h2>Results</h2>
+            <div id="results" class="cards"></div>
+        </div>
+    </div>
+
+    <!-- Direct path to JS -->
+    <script src="static/script.js"></script>
+</body>
+</html>
